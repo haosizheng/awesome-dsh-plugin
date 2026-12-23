@@ -1,0 +1,8 @@
+url: https://github.com/haosizheng/dsh-gameartkit
+name: haosizheng/dsh-gameartkit
+category: workflow
+icon: https://raw.githubusercontent.com/haosizheng/dsh-gameartkit/main/assets/icon-180.png
+tarball: https://github.com/haosizheng/dsh-gameartkit/releases/download/v0.1.0/dsh-gameartkit-0.1.0.tgz
+description:
+  en: Turn a game-art reference screenshot and split PNG assets into a measured spec package, then implement the UI in an existing mini-game or Canvas project with an optional bounded preview QA loop.
+  zh: 把游戏参考截图和拆分 PNG 素材量成可核验的规格包，再按规格实装到现有小游戏或 Canvas 项目，并可选进行有上限的预览 QA。
